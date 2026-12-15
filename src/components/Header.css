@@ -135,4 +135,14 @@
     font-size: 1rem;
     padding: 0;
   }
+
+  .nav-call a {
+    color: var(--color-accent);
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .nav-call a:hover {
+    color: var(--color-accent-hover);
+  }
 }

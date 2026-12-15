@@ -58,6 +58,11 @@ function Header() {
                 Contact Us
               </Link>
             </li>
+            <li className="nav-call">
+              <a href="tel:+12673578007" onClick={handleNavClick}>
+                (267) 357-8007
+              </a>
+            </li>
           </ul>
         </nav>
       </div>

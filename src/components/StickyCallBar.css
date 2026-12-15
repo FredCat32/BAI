@@ -1,0 +1,45 @@
+.sticky-call-bar {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .sticky-call-bar {
+    display: flex;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1100;
+    gap: 10px;
+    padding: 12px 16px calc(12px + env(safe-area-inset-bottom));
+    background: var(--color-surface);
+    border-top: 1px solid var(--color-border);
+    box-shadow: 0 -4px 18px rgba(29, 27, 24, 0.08);
+  }
+
+  .sticky-call-primary,
+  .sticky-call-secondary {
+    flex: 1;
+    text-align: center;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    border-radius: 5px;
+    padding: 14px 10px;
+  }
+
+  .sticky-call-primary {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+  }
+
+  .sticky-call-secondary {
+    border: 1px solid var(--color-ink);
+    color: var(--color-ink);
+    background: var(--color-surface);
+  }
+
+  .app {
+    padding-bottom: 88px;
+  }
+}

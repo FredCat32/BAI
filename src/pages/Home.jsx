@@ -33,7 +33,9 @@ function Home() {
             <Link to="/contact" className="cta-button">
               Book a free consultation
             </Link>
-            <Link to="/about" className="text-link">About BerksAI &rarr;</Link>
+            <a href="tel:+12673578007" className="text-link">
+              Or call (267) 357-8007
+            </a>
           </div>
         </div>
       </section>
@@ -289,9 +291,10 @@ function Home() {
             <div className="faq-item">
               <h3>How do I get started?</h3>
               <p>
-                Call 267-357-8007 or email us to book a free consultation.
-                We'll talk through your situation and outline next steps. No
-                commitment required.
+                Call <a href="tel:+12673578007">(267) 357-8007</a>, or{' '}
+                <Link to="/contact">request a call back</Link>. The first
+                conversation is free. We&apos;ll talk through your situation and
+                outline next steps. No commitment required.
               </p>
             </div>
           </div>
