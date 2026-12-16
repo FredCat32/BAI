@@ -11,3 +11,7 @@ server/.env
 # Private marketing notes (prospect names, personal details). Never commit: repo is public.
 marketing/
 dist-ssr/
+
+# Lead radar runtime output / scraped cache
+lead-radar/out/
+lead-radar/cache/
