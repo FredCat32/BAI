@@ -21,13 +21,13 @@ function Home() {
       <section className="hero">
         <div className="container hero-inner">
           <p className="eyebrow">AI training &amp; consulting &middot; Reading, Berks County &amp; Eastern PA</p>
-          <h1>Protect your AI investment.</h1>
+          <h1>Get real results from AI, measured on your own work.</h1>
           <p className="hero-subtitle">
-            Most businesses are already paying for AI tools. Whether that spend pays off
-            depends on how well your team uses them. We come to your office in Reading,
-            across Berks County, and throughout Eastern Pennsylvania, train your people to
-            get reliable, repeatable results, then help you decide where else AI is worth
-            the money.
+            Whether your team already pays for AI tools or hasn't started, we find the
+            repetitive work where AI is worth using, then train your people or build the
+            tool, and measure the result before and after. If you're already paying for AI,
+            that's how you protect the investment. We come to your office in Reading,
+            across Berks County, and throughout Eastern Pennsylvania.
           </p>
           <div className="hero-actions">
             <Link to="/contact" className="cta-button">
@@ -228,13 +228,13 @@ function Home() {
             <h2>From the blog</h2>
             <div className="featured-post">
               <h3>
-                <Link to="/blog/what-small-businesses-should-know-before-starting-with-ai">
-                  What Small Businesses Should Know Before Starting With AI
+                <Link to="/blog/faster-quotes-from-contractor-emails">
+                  Faster Quotes: Turning Contractor Emails Into Draft Parts Lists
                 </Link>
               </h3>
               <p>
-                What tends to work, what's overhyped, and how to measure whether AI
-                actually paid off, before you spend anything.
+                How supply houses and contractors can use AI to build the first draft of a
+                quote, with a person checking every line, and how to test it on one old request.
               </p>
               <Link to="/blog" className="blog-link">
                 Read more articles &rarr;

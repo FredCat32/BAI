@@ -4,6 +4,13 @@ import './Blog.css'
 
 const blogPosts = [
   {
+    id: 'faster-quotes-from-contractor-emails',
+    title: 'Faster Quotes: Turning Contractor Emails Into Draft Parts Lists',
+    date: 'December 30, 2026',
+    excerpt: 'How supply houses, distributors, and contractors can use AI to build the first draft of a quote from a customer email thread, with a person checking every line, and how to test it on one old request.',
+    readTime: '6 min read'
+  },
+  {
     id: 'enabling-ai-use-inside-your-company',
     title: 'Enabling AI Use Inside Your Company: What the Research Says About Quality and Efficiency',
     date: 'November 18, 2026',
