@@ -7,9 +7,10 @@ Guidance for AI coding assistants (Claude Code, Warp/Oz) working in this reposit
 BerksAI is the marketing website for a small AI training and consulting business based in Oley, PA, serving Berks County and Eastern Pennsylvania.
 
 **Positioning (keep copy consistent with this):**
-1. **On-site AI prompt training is the #1 offering**, with an emphasis on ROI from tools clients already pay for.
-2. AI strategy and ROI assessment.
-3. Machine learning on client data, workflow automation, custom assistants, document processing, data/systems integration, leadership workshops, ongoing support.
+The umbrella message is "Get real results from AI, measured on your own work": find where AI pays off, prove it with before-and-after numbers, and only train or build what earns it. Two equal entry points:
+1. **On-site AI prompt training**, with an emphasis on ROI from tools clients already pay for ("protect your AI investment").
+2. **Quoting and workflow automation** for distributors, supply houses, contractors, and manufacturers: turn customer emails and documents into a draft quote or order (parts list, pricing from the customer's own price list, stock check, approved substitutions) that a person reviews and approves. A person always has the final approval.
+Supporting services: AI strategy and ROI assessment, machine learning on client data, custom assistants, document processing, data/systems integration, leadership workshops, ongoing support.
 
 Tools the business trains on and supports: Microsoft Copilot, ChatGPT, Claude and Claude Cowork, Google Gemini, Grok, GitHub Copilot, Perplexity.
 
@@ -19,7 +20,7 @@ Tools the business trains on and supports: Microsoft Copilot, ChatGPT, Claude an
 - Keep the tone professional: no profanity.
 - n8n and Activepieces are retired. Do not reference them.
 - Pricing is not published on the site.
-- Engagements are described as a process, not a package: look at current AI use, baseline a few real tasks, train on those tasks, re-measure, recommend a next step. Do not promise specific results, savings, or timelines.
+- Engagements are a free opening conversation, then a scoped paid pilot. Agree on price, scope, baseline, and what counts as success before it starts. For quoting, the free first step is a draft from one past request (about 48 hours); the paid pilot adds pricing and stock matching using the customer's own data. Training engagements follow the same measured arc: look at current AI use, baseline a few real tasks, train on those tasks, re-measure, recommend a next step.
 
 ## Development Commands
 

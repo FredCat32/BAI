@@ -229,12 +229,13 @@ function Home() {
             <div className="featured-post">
               <h3>
                 <Link to="/blog/faster-quotes-from-contractor-emails">
-                  Faster Quotes: Turning Contractor Emails Into Draft Parts Lists
+                  Faster Quotes: From Contractor Email to Priced Draft
                 </Link>
               </h3>
               <p>
-                How supply houses and contractors can use AI to build the first draft of a
-                quote, with a person checking every line, and how to test it on one old request.
+                How supply houses and contractors can use AI to turn a customer email into a
+                priced draft quote, with a person approving every quote, and how to test it on
+                one old request.
               </p>
               <Link to="/blog" className="blog-link">
                 Read more articles &rarr;
