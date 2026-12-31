@@ -6,14 +6,14 @@ function Home() {
   return (
     <div className="home-page">
       <Helmet>
-        <title>BerksAI | AI Training & Consulting in Reading and Berks County, PA</title>
+        <title>BerksAI | AI Quoting, Workflows & Training | Reading, PA</title>
         <meta
           name="description"
-          content="On-site AI prompt training and consulting for businesses in Reading, Berks County, Lancaster, and Eastern PA. Copilot, ChatGPT, Claude, and Gemini, measured before and after."
+          content="AI quoting and workflow automation, plus on-site AI training, for businesses in Reading, Berks County, Lancaster, and Eastern PA. Measured before and after."
         />
         <link rel="canonical" href="https://berksai.com/" />
-        <meta property="og:title" content="BerksAI | AI Training & Consulting in Reading and Berks County, PA" />
-        <meta property="og:description" content="On-site AI prompt training focused on ROI. Microsoft Copilot, ChatGPT, Claude, Gemini, and more." />
+        <meta property="og:title" content="BerksAI | AI Quoting, Workflows & Training | Reading, PA" />
+        <meta property="og:description" content="AI quoting and workflow automation, plus on-site AI training, measured on your own work. Reading, Berks County, and Eastern PA." />
         <meta property="og:url" content="https://berksai.com/" />
         <meta property="og:type" content="website" />
       </Helmet>

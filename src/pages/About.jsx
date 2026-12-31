@@ -6,13 +6,13 @@ function About() {
   return (
     <div className="about-page">
       <Helmet>
-        <title>About BerksAI | AI Trainer Matthew Irving | Oley, PA</title>
+        <title>About BerksAI | AI Engineer Matthew Irving | Oley, PA</title>
         <meta
           name="description"
           content="Meet Matthew Irving, AI engineer and founder of BerksAI. On-site AI prompt training and consulting for Berks County businesses, with before-and-after measurement. Based in Oley, PA."
         />
         <link rel="canonical" href="https://berksai.com/about" />
-        <meta property="og:title" content="About BerksAI | AI Trainer Matthew Irving" />
+        <meta property="og:title" content="About BerksAI | AI Engineer Matthew Irving" />
         <meta property="og:description" content="Meet Matthew Irving, founder of BerksAI. On-site AI prompt training and consulting for Berks County businesses." />
         <meta property="og:url" content="https://berksai.com/about" />
       </Helmet>
