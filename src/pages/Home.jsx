@@ -20,7 +20,7 @@ function Home() {
 
       <section className="hero">
         <div className="container hero-inner">
-          <p className="eyebrow">AI training &amp; consulting &middot; Reading, Berks County &amp; Eastern PA</p>
+          <p className="eyebrow">AI workflows &amp; training &middot; Reading, Berks County &amp; Eastern PA</p>
           <h1>Get real results from AI, measured on your own work.</h1>
           <p className="hero-subtitle">
             Whether your team already pays for AI tools or hasn't started, we find the
@@ -40,78 +40,6 @@ function Home() {
         </div>
       </section>
 
-      <section className="feature">
-        <div className="container feature-grid">
-          <div>
-            <p className="eyebrow">Our #1 service</p>
-            <h2>On-site prompt training for your team</h2>
-            <p className="lead">
-              We come to you. Hands-on sessions built around the work your team actually
-              does, delivered by people experienced in AI training, with a focus on
-              return on the tools you've already bought.
-            </p>
-          </div>
-          <ul className="check-list">
-            <li>
-              <strong>Aimed at ROI.</strong> We start with the tasks that cost your team the
-              most time and train against those first, so the payoff is easy to see.
-            </li>
-            <li>
-              <strong>Prompts for your real tasks.</strong> Emails, proposals, reports,
-              customer replies, and whatever else eats your week.
-            </li>
-            <li>
-              <strong>A shared prompt library.</strong> Tested templates your whole team
-              can reuse, so results don't depend on who happens to be good at it.
-            </li>
-            <li>
-              <strong>Knowing the limits.</strong> Where AI is reliable, where it makes
-              things up, and what should never go into a chat window.
-            </li>
-            <li>
-              <strong>Written reference.</strong> Everything documented so training
-              sticks after the session ends.
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <section className="feature alt">
-        <div className="container feature-grid">
-          <div>
-            <h2>We measure it, so nobody is guessing</h2>
-            <p className="lead">
-              Before we train anyone, we look at how your team works today. Afterward,
-              we check again. You see what changed and what didn't. Sometimes the right
-              answer is a better prompt, a different tool, or no AI at all, and we'll
-              say so.
-            </p>
-          </div>
-          <ul className="check-list">
-            <li>
-              <strong>A look at what's in use today.</strong> Which AI tools your team has,
-              who uses them, what for, and which ones are going unused.
-            </li>
-            <li>
-              <strong>A baseline on real tasks.</strong> We time a few routine tasks and
-              note how much rework they need, so there's something to compare against.
-            </li>
-            <li>
-              <strong>Training on those same tasks.</strong> Hands-on, built around your
-              own emails, documents, and procedures.
-            </li>
-            <li>
-              <strong>A follow-up measurement.</strong> Time, rework, and quality on the
-              same tasks, plus how often the tools are actually used, in a short written
-              summary.
-            </li>
-            <li>
-              <strong>A clear next step.</strong> More training, a different tool, or
-              nothing further. If something didn't help, we'll tell you to drop it.
-            </li>
-          </ul>
-        </div>
-      </section>
 
       <section className="feature" id="quoting-pilot">
         <div className="container feature-grid">
@@ -177,6 +105,79 @@ function Home() {
             <li>
               <strong>You can ask for it back.</strong> When a pilot ends, you can ask me to
               delete what you shared.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="feature">
+        <div className="container feature-grid">
+          <div>
+            <p className="eyebrow">On-site training</p>
+            <h2>On-site prompt training for your team</h2>
+            <p className="lead">
+              We come to you. Hands-on sessions built around the work your team actually
+              does, delivered by people experienced in AI training, with a focus on
+              return on the tools you've already bought.
+            </p>
+          </div>
+          <ul className="check-list">
+            <li>
+              <strong>Aimed at ROI.</strong> We start with the tasks that cost your team the
+              most time and train against those first, so the payoff is easy to see.
+            </li>
+            <li>
+              <strong>Prompts for your real tasks.</strong> Emails, proposals, reports,
+              customer replies, and whatever else eats your week.
+            </li>
+            <li>
+              <strong>A shared prompt library.</strong> Tested templates your whole team
+              can reuse, so results don't depend on who happens to be good at it.
+            </li>
+            <li>
+              <strong>Knowing the limits.</strong> Where AI is reliable, where it makes
+              things up, and what should never go into a chat window.
+            </li>
+            <li>
+              <strong>Written reference.</strong> Everything documented so training
+              sticks after the session ends.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="feature alt">
+        <div className="container feature-grid">
+          <div>
+            <h2>We measure it, so nobody is guessing</h2>
+            <p className="lead">
+              Before we train anyone, we look at how your team works today. Afterward,
+              we check again. You see what changed and what didn't. Sometimes the right
+              answer is a better prompt, a different tool, or no AI at all, and we'll
+              say so.
+            </p>
+          </div>
+          <ul className="check-list">
+            <li>
+              <strong>A look at what's in use today.</strong> Which AI tools your team has,
+              who uses them, what for, and which ones are going unused.
+            </li>
+            <li>
+              <strong>A baseline on real tasks.</strong> We time a few routine tasks and
+              note how much rework they need, so there's something to compare against.
+            </li>
+            <li>
+              <strong>Training on those same tasks.</strong> Hands-on, built around your
+              own emails, documents, and procedures.
+            </li>
+            <li>
+              <strong>A follow-up measurement.</strong> Time, rework, and quality on the
+              same tasks, plus how often the tools are actually used, in a short written
+              summary.
+            </li>
+            <li>
+              <strong>A clear next step.</strong> More training, a different tool, or
+              nothing further. If something didn't help, we'll tell you to drop it.
             </li>
           </ul>
         </div>

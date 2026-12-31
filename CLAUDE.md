@@ -7,9 +7,10 @@ Guidance for AI coding assistants (Claude Code, Warp/Oz) working in this reposit
 BerksAI is the marketing website for a small AI training and consulting business based in Oley, PA, serving Berks County and Eastern Pennsylvania.
 
 **Positioning (keep copy consistent with this):**
-The umbrella message is "Get real results from AI, measured on your own work": find where AI pays off, prove it with before-and-after numbers, and only train or build what earns it. Two equal entry points:
-1. **On-site AI prompt training**, with an emphasis on ROI from tools clients already pay for ("protect your AI investment").
-2. **Quoting and workflow automation** for distributors, supply houses, contractors, and manufacturers: turn customer emails and documents into a draft quote or order (parts list, pricing from the customer's own price list, stock check, approved substitutions) that a person reviews and approves. A person always has the final approval.
+The umbrella message is "Get real results from AI, measured on your own work": find where AI pays off, prove it with before-and-after numbers, and only train or build what earns it. Two entry points; the homepage leads with the first, but both are real offers and neither is being dropped:
+1. **Quoting and workflow automation** (current outreach focus) for distributors, supply houses, contractors, and manufacturers: turn customer emails and documents into a draft quote or order (parts list, pricing from the customer's own price list, stock check, approved substitutions) that a person reviews and approves. A person always has the final approval. Local, on-site, done-for-you tone (not enterprise-software tone).
+2. **On-site AI prompt training**, with an emphasis on ROI from tools clients already pay for ("protect your AI investment"). Also the lighter entry point for businesses with no quoting problem or that aren't ready for a pilot.
+Homepage order: hero, quoting pilot steps, what happens to your data, on-site training, how we measure, tools, services. Revisit the order after about 60 days based on which offer produces conversations and pilots.
 Supporting services: AI strategy and ROI assessment, machine learning on client data, custom assistants, document processing, data/systems integration, leadership workshops, ongoing support.
 
 Tools the business trains on and supports: Microsoft Copilot, ChatGPT, Claude and Claude Cowork, Google Gemini, Grok, GitHub Copilot, Perplexity.
