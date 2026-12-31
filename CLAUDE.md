@@ -20,7 +20,7 @@ Tools the business trains on and supports: Microsoft Copilot, ChatGPT, Claude an
 - Keep the tone professional: no profanity.
 - n8n and Activepieces are retired. Do not reference them.
 - Pricing is not published on the site.
-- Engagements are a free opening conversation, then a scoped paid pilot. Agree on price, scope, baseline, and what counts as success before it starts. For quoting, the free first step is a draft from one past request (about 48 hours); the paid pilot adds pricing and stock matching using the customer's own data. Training engagements follow the same measured arc: look at current AI use, baseline a few real tasks, train on those tasks, re-measure, recommend a next step.
+- Engagements are a free opening conversation, then a free pilot (a test). Agree on scope, baseline, and what counts as success before it starts. Payment comes if the client keeps using it on an ongoing basis; the pilot itself is not charged. Do not write "paid pilot" in site copy. For quoting, the free first step is a draft from one past request (about 48 hours); the pilot adds pricing and stock matching using the customer's own data. Training engagements follow the same measured arc: look at current AI use, baseline a few real tasks, train on those tasks, re-measure, recommend a next step.
 
 ## Development Commands
 
