@@ -136,9 +136,9 @@ function Home() {
               yourself.
             </li>
             <li>
-              <strong>A small pilot, agreed up front.</strong> If it looks useful, we
-              settle scope, a baseline, and what counts as success before anything
-              starts.
+              <strong>A no-strings pilot, agreed up front.</strong> If it looks useful, you
+              try the real tool on your own requests. We settle scope, a baseline, and what
+              counts as success first, and you're under no obligation to keep it.
             </li>
             <li>
               <strong>Then pricing and stock, from your own data.</strong> The pilot adds
