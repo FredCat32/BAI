@@ -113,6 +113,75 @@ function Home() {
         </div>
       </section>
 
+      <section className="feature" id="quoting-pilot">
+        <div className="container feature-grid">
+          <div>
+            <p className="eyebrow">Quoting and workflow automation</p>
+            <h2>How a quoting pilot works</h2>
+            <p className="lead">
+              If your team spends hours turning customer emails and documents into quotes,
+              we start small and prove it on your own work. I'll show you a draft before you
+              pay anything, and a person on your team approves every quote.
+            </p>
+          </div>
+          <ul className="check-list">
+            <li>
+              <strong>A free first draft.</strong> Send me one request you've already
+              quoted, with customer details removed. I'll send back a draft parts list in
+              about 48 hours.
+            </li>
+            <li>
+              <strong>Your people check it.</strong> Whoever normally builds the quote
+              reviews the draft. We time it and count what it got wrong, so you see it for
+              yourself.
+            </li>
+            <li>
+              <strong>A small paid pilot, agreed up front.</strong> If it looks useful, we
+              settle price, scope, a baseline, and what counts as success before anything
+              starts.
+            </li>
+            <li>
+              <strong>Then pricing and stock, from your own data.</strong> The pilot adds
+              matching to your price list and inventory, on a defined set of requests.
+            </li>
+            <li>
+              <strong>A written result and a clear next step.</strong> Keep it, expand it,
+              or stop. If it didn't help, we'll say so.
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section className="feature alt" id="your-data">
+        <div className="container feature-grid">
+          <div>
+            <h2>What happens to your data</h2>
+            <p className="lead">
+              Your quotes, prices, and customer information are yours. I'm local, you can
+              call me, and I'll answer plainly before you share anything.
+            </p>
+          </div>
+          <ul className="check-list">
+            <li>
+              <strong>You choose what to share.</strong> The free first draft needs one past
+              request with customer details removed, and no price list or inventory data.
+            </li>
+            <li>
+              <strong>You know where it goes.</strong> Before you share anything, I'll tell
+              you which tools and services would see it.
+            </li>
+            <li>
+              <strong>A person approves every quote.</strong> The tool prepares a draft.
+              Nothing goes to your customer until someone on your team signs off.
+            </li>
+            <li>
+              <strong>You can ask for it back.</strong> When a pilot ends, you can ask me to
+              delete what you shared.
+            </li>
+          </ul>
+        </div>
+      </section>
+
       <section className="tools-strip">
         <div className="container">
           <p className="tools-label">Training on the tools your business already uses</p>
