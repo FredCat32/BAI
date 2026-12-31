@@ -136,8 +136,8 @@ function Home() {
               yourself.
             </li>
             <li>
-              <strong>A small paid pilot, agreed up front.</strong> If it looks useful, we
-              settle price, scope, a baseline, and what counts as success before anything
+              <strong>A small pilot, agreed up front.</strong> If it looks useful, we
+              settle scope, a baseline, and what counts as success before anything
               starts.
             </li>
             <li>

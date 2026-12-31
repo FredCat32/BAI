@@ -149,7 +149,7 @@ function QuotingWithAI() {
             the lines it got wrong.
           </li>
           <li>
-            <strong>Decide on a trial.</strong> If it looks useful, we agree on a small paid pilot on a
+            <strong>Decide on a trial.</strong> If it looks useful, we agree on a small pilot on a
             defined set of requests. That's where pricing, stock matching, and substitutions come in,
             using your price list and inventory export. Before it starts, we agree on the baseline and
             what success means, then measure it.
