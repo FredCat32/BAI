@@ -4,6 +4,13 @@ import './Blog.css'
 
 const blogPosts = [
   {
+    id: 'ai-momentum-2027-berks-county',
+    title: 'AI in 2027: What the Momentum Means for Berks County',
+    date: 'January 1, 2027',
+    excerpt: 'About one in five U.S. businesses reported using AI in spring 2026, and small firms are lagging. What the Census data says, what Berks County\'s economy looks like, and five practical steps for the first quarter.',
+    readTime: '7 min read'
+  },
+  {
     id: 'faster-quotes-from-contractor-emails',
     title: 'Faster Quotes: From Contractor Email to Priced Draft',
     date: 'December 30, 2026',

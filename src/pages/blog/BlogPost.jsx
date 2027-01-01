@@ -7,8 +7,10 @@ import Post4 from './posts/Post4'
 import Post5 from './posts/Post5'
 import WhenNotToUseAI from './posts/when-not-to-use-ai'
 import QuotingWithAI from './posts/quoting-with-ai'
+import AIMomentum2027 from './posts/ai-momentum-2027'
 
 export const posts = {
+  'ai-momentum-2027-berks-county': AIMomentum2027,
   'faster-quotes-from-contractor-emails': QuotingWithAI,
   '5-ways-pennsylvania-businesses-can-use-ai': Post1,
   'what-small-businesses-should-know-before-starting-with-ai': Post2,
