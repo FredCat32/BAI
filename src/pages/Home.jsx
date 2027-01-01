@@ -6,13 +6,13 @@ function Home() {
   return (
     <div className="home-page">
       <Helmet>
-        <title>BerksAI | AI Quoting, Workflows & Training | Reading, PA</title>
+        <title>BerksAI | AI Agents, Workflows, and Training | Reading, PA</title>
         <meta
           name="description"
           content="AI quoting and workflow automation, plus on-site AI training, for businesses in Reading, Berks County, Lancaster, and Eastern PA. Measured before and after."
         />
         <link rel="canonical" href="https://berksai.com/" />
-        <meta property="og:title" content="BerksAI | AI Quoting, Workflows & Training | Reading, PA" />
+        <meta property="og:title" content="BerksAI | AI Agents, Workflows, and Training | Reading, PA" />
         <meta property="og:description" content="AI quoting and workflow automation, plus on-site AI training, measured on your own work. Reading, Berks County, and Eastern PA." />
         <meta property="og:url" content="https://berksai.com/" />
         <meta property="og:type" content="website" />
@@ -203,36 +203,44 @@ function Home() {
         <div className="container">
           <h2>The full range of AI services</h2>
           <p className="section-intro">
-            Training comes first. When it points to something worth building, we can
-            take that on too.
+            Quoting and workflow come first, with training alongside. When something is
+            worth building, we can take that on too.
           </p>
           <div className="services-grid">
             <div className="service-card">
-              <h3>AI strategy &amp; ROI assessment</h3>
+              <h3>Quote drafting</h3>
               <p>
-                Review your current tools and processes, identify where AI will and won't
-                pay off, and lay out costs and tradeoffs in plain language.
+                Turn customer emails and attachments into a draft quote for your team to review and approve.
               </p>
             </div>
             <div className="service-card">
-              <h3>Machine learning</h3>
+              <h3>Fast replies to new inquiries</h3>
               <p>
-                Forecasting, classification, anomaly detection, and other models built on
-                your own business data.
+                New web and email inquiries get a prompt reply and the right follow-up questions, so leads don't go cold.
               </p>
             </div>
             <div className="service-card">
-              <h3>Workflow automation</h3>
+              <h3>Missed-call text back</h3>
               <p>
-                Client intake, follow-ups, scheduling, and other repetitive multi-step
-                processes.
+                When a call goes unanswered, the caller gets a text and your team sees it.
               </p>
             </div>
             <div className="service-card">
-              <h3>Custom AI assistants</h3>
+              <h3>AI receptionist</h3>
               <p>
-                Chatbots and internal assistants trained on your own documents and
-                policies.
+                An automated assistant answers calls, takes messages, and passes booking requests to your team. Callers are told it's an assistant, and a person follows up.
+              </p>
+            </div>
+            <div className="service-card">
+              <h3>Appointment reminders</h3>
+              <p>
+                Reminders and rebooking messages that cut down on no-shows.
+              </p>
+            </div>
+            <div className="service-card">
+              <h3>Follow-up on open quotes</h3>
+              <p>
+                A nudge to customers who haven't answered yet, drafted for you to approve.
               </p>
             </div>
             <div className="service-card">
@@ -242,24 +250,21 @@ function Home() {
               </p>
             </div>
             <div className="service-card">
-              <h3>Data &amp; systems integration</h3>
+              <h3>Data &amp; reporting</h3>
               <p>
-                Clean up and connect your data and software so AI tools have something
-                reliable to work with.
+                Pull data from your different systems into one clean report or sheet, and connect the software behind it.
               </p>
             </div>
             <div className="service-card">
-              <h3>Executive &amp; leadership workshops</h3>
+              <h3>Custom AI assistants</h3>
               <p>
-                Briefings for owners and managers on what AI can do, what it can't, and
-                how to set sensible usage policies.
+                Chatbots and internal assistants trained on your own documents and policies.
               </p>
             </div>
             <div className="service-card">
-              <h3>Ongoing support</h3>
+              <h3>Training, strategy &amp; support</h3>
               <p>
-                Follow-up sessions, prompt library updates, and answers when your team
-                gets stuck.
+                On-site training, ROI assessments, leadership briefings, and follow-up support when your team gets stuck.
               </p>
             </div>
           </div>
